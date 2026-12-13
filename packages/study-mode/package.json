@@ -1,0 +1,25 @@
+{
+  "name": "@dsh-study-kit/study-mode",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "学习流 agent preset：讲解、做题、复盘、复习、默写、整理，按学习者画像定颗粒度。",
+  "main": "index.js",
+  "exports": {
+    ".": "./index.js",
+    "./presets/study/agent.cordis.yml": "./presets/study/agent.cordis.yml",
+    "./presets/study/preset.yml": "./presets/study/preset.yml",
+    "./cordis.patch.desktop.yml": "./cordis.patch.desktop.yml",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "presets/study/agent.cordis.yml",
+    "presets/study/preset.yml",
+    "cordis.patch.desktop.yml",
+    "locale/*.json",
+    "icon.svg"
+  ]
+}

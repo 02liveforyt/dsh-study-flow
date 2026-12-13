@@ -1,0 +1,13 @@
+{
+  "version": 1,
+  "initializedAt": "2026-01-01 09:00",
+  "省份": "示例省",
+  "教材版本": "人教版",
+  "年级": "高二",
+  "首选科目": "物理",
+  "再选科目": ["化学", "生物"],
+  "段位": "函数基本会，立体几何还没学",
+  "数据根目录": "/home/you/study-data",
+  "同意落盘": true,
+  "personaFile": "/home/you/study-data/persona.md"
+}

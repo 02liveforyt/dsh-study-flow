@@ -1,0 +1,14 @@
+{
+  "meta": {
+    "title": "Study view (prototype)",
+    "description": "Registers a study-view entry into the conversation view list and switches views through props.openView."
+  },
+  "view": "Study view",
+  "current": "Current view",
+  "focus": "Focus",
+  "none": "(none)",
+  "toChat": "Back to chat",
+  "toSelf": "Switch here with focus",
+  "pending": "A focus request for this view was consumed",
+  "hint": "A tab press goes through selectView; openView(view, focus) carries a focus and is cleared by completeViewRequest once consumed."
+}

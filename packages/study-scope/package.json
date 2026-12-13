@@ -1,0 +1,18 @@
+{
+  "name": "@dsh-study-kit/study-scope",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "学习流专用收窄：从 study preset 的作用域里把用不到的工具从模型工具表摘掉，并给 genui 卡片加一条学习场景的硬触发规则。",
+  "main": "index.js",
+  "exports": {
+    ".": "./index.js",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js"
+  ],
+  "dependencies": {
+    "@dsh-study-kit/study-config": "*"
+  }
+}

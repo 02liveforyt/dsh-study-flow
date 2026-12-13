@@ -1,0 +1,36 @@
+{
+  "name": "@dsh-study-kit/study-explain",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "一题一图三步：把讲题脚本编译成自带语音的 HTML 播放器，在右栏逐步播放。",
+  "main": "index.js",
+  "exports": {
+    ".": "./index.js",
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./client": "./client.js",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/zh.json",
+    "locale/en.json"
+  ],
+  "dependencies": {
+    "@dsh-study-kit/study-config": "*"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-sidebar"
+      ]
+    }
+  }
+}

@@ -1,0 +1,4 @@
+- insert:
+    - id: dsh-study-capsule
+      name: '@dsh-study-kit/study-capsule'
+      config: {}

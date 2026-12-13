@@ -1,0 +1,4 @@
+- insert:
+    - id: dsh-study-view
+      name: '@dsh-study-kit/study-view'
+      config: {}

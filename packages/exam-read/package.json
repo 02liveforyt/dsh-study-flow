@@ -1,0 +1,18 @@
+{
+  "name": "@dsh-study-kit/exam-read",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "exam_read：讲题前一次拿到某道题的题干和切好的题图，agent 不用自己翻索引、OCR 文本和切图目录。",
+  "main": "index.js",
+  "exports": {
+    ".": "./index.js",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js"
+  ],
+  "dependencies": {
+    "@dsh-study-kit/study-config": "*"
+  }
+}

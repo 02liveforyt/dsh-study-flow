@@ -1,0 +1,38 @@
+{
+  "name": "@dsh-study-kit/study-graph",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "可编辑的概念依赖图面板：按前置 / 后续关系排布知识点，并显示挂在每个知识点上的题库、易错点与证据数量。",
+  "main": "index.js",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg"
+  ],
+  "dependencies": {
+    "@dsh-study-kit/study-config": "*"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-sidebar"
+      ]
+    }
+  }
+}

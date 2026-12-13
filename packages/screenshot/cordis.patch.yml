@@ -1,0 +1,4 @@
+- insert:
+    - id: dsh-screenshot
+      name: '@dsh-study-kit/screenshot'
+      config: {}

@@ -1,0 +1,15 @@
+{
+  "name": "@dsh-study-kit/study-config",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "学习流共享配置：所有插件从这里拿笔记/错题本根目录，不各自写死路径。",
+  "main": "index.js",
+  "exports": {
+    ".": "./index.js",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js"
+  ]
+}

@@ -1,0 +1,4 @@
+- insert:
+    - id: dsh-study-explain
+      name: '@dsh-study-kit/study-explain'
+      config: {}

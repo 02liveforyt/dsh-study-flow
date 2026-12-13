@@ -1,0 +1,20 @@
+{
+  "button": "Screenshot",
+  "buttonHint": "Capture, select an area, annotate, then insert",
+  "capturing": "Capturing…",
+  "done": "Screenshot inserted",
+  "failed": "Screenshot failed",
+  "locked": "Screen is locked — unlock first",
+  "noSession": "No conversation is available",
+  "pickTitle": "Select the part you need",
+  "pickHint": "Drag a selection, or draw on it with the brush",
+  "toolRect": "Select",
+  "toolBrush": "Brush",
+  "brushColor": "Color",
+  "undo": "Undo stroke",
+  "reset": "Redo",
+  "whole": "Whole screen",
+  "confirm": "Insert",
+  "cancel": "Cancel",
+  "empty": "No selection yet — use “Whole screen” or drag a box"
+}

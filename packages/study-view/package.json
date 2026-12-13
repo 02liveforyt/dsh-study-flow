@@ -1,0 +1,33 @@
+{
+  "name": "@dsh-study-kit/study-view",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "会话视图原型：往会话视图列表槽里注册一个学习视图，用 openView 在聊天和本视图之间切换。",
+  "main": "index.js",
+  "exports": {
+    ".": "./index.js",
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./client": "./client.js",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/zh.json",
+    "locale/en.json"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-sidebar"
+      ]
+    }
+  }
+}

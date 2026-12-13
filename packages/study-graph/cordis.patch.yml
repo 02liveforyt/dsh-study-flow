@@ -1,0 +1,4 @@
+- insert:
+    - id: dsh-study-graph
+      name: '@dsh-study-kit/study-graph'
+      config: {}

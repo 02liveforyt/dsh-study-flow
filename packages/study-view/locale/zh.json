@@ -1,0 +1,14 @@
+{
+  "meta": {
+    "title": "学习视图（原型）",
+    "description": "往会话视图列表里注册一个 study-view，用 props.openView 回聊天或带 focus 切回自己。"
+  },
+  "view": "学习视图",
+  "current": "当前视图",
+  "focus": "本次定位",
+  "none": "（无）",
+  "toChat": "回聊天",
+  "toSelf": "切回本视图",
+  "pending": "收到一次带 focus 的切换请求",
+  "hint": "标签点按走 selectView；带 focus 的跳转走 openView(view, focus)，消费后由 completeViewRequest 清空。"
+}

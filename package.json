@@ -1,0 +1,29 @@
+{
+  "name": "dsh-study-kit",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "给 DSH 用的个人学习流插件套装（目前只有初始化向导）。",
+  "workspaces": [
+    "packages/*"
+  ],
+  "scripts": {
+    "test": "node --test packages/study-setup/test/setup.test.mjs packages/question-bank/test/default-bank.test.mjs"
+  },
+  "peerDependencies": {
+    "dsh-genui": "^0.3.4",
+    "dsh-ego-browser": "^0.13.0",
+    "@a9i5k4/dsh-auto-memory": "^3.3.17"
+  },
+  "peerDependenciesMeta": {
+    "dsh-genui": {
+      "optional": true
+    },
+    "dsh-ego-browser": {
+      "optional": true
+    },
+    "@a9i5k4/dsh-auto-memory": {
+      "optional": true
+    }
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "button": "截图",
+  "buttonHint": "截取屏幕，框选并标注后插入输入框",
+  "capturing": "正在截图…",
+  "done": "已插入截图",
+  "failed": "截图失败",
+  "locked": "屏幕已锁定，先解锁再截图",
+  "noSession": "当前没有可用的对话",
+  "pickTitle": "框选要用的部分",
+  "pickHint": "拖拽画出选区，或用画笔在上面标注",
+  "toolRect": "框选",
+  "toolBrush": "画笔",
+  "brushColor": "颜色",
+  "undo": "撤销一笔",
+  "reset": "重选",
+  "whole": "整屏",
+  "confirm": "插入",
+  "cancel": "取消",
+  "empty": "还没画选区，点「整屏」直接插入或先拖一个框"
+}

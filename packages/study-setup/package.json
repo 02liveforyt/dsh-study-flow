@@ -1,0 +1,31 @@
+{
+  "name": "@dsh-study-kit/study-setup",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "学习流初始化向导：装上后弹引导页填省份、教材版本、年级、选科、段位和错题本目录，写配置、生成 persona.md，并按科目建错题本骨架。",
+  "main": "index.js",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-settings-general"
+      ]
+    }
+  }
+}

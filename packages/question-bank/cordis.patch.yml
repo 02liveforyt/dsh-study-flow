@@ -1,0 +1,4 @@
+- insert:
+    - id: dsh-question-bank
+      name: '@dsh-study-kit/question-bank'
+      config: {}

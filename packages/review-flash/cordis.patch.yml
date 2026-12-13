@@ -1,0 +1,4 @@
+- insert:
+    - id: dsh-review-flash
+      name: '@dsh-study-kit/review-flash'
+      config: {}

@@ -1,0 +1,19 @@
+{
+  "name": "@dsh-study-kit/study-profile",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "学习流：学习者画像确定性检索/回写工具（profile_lookup / profile_writeback），供 study preset 的 agent 直接调用。",
+  "main": "index.js",
+  "exports": {
+    ".": "./index.js",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "profile-core.mjs"
+  ],
+  "dependencies": {
+    "@dsh-study-kit/study-config": "*"
+  }
+}

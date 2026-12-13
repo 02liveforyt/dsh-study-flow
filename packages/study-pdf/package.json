@@ -1,0 +1,18 @@
+{
+  "name": "@dsh-study-kit/study-pdf",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "pdf_read：把 pdfread.py 包成 agent 可直接调的按页读 PDF 工具，省 token。",
+  "main": "index.js",
+  "exports": {
+    ".": "./index.js",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js"
+  ],
+  "dependencies": {
+    "@dsh-study-kit/study-config": "*"
+  }
+}

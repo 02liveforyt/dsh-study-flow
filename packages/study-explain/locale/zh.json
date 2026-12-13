@@ -1,0 +1,18 @@
+{
+  "tab": "讲题",
+  "open": "讲题",
+  "loading": "读取中…",
+  "empty": "还没有讲题卡",
+  "emptyHint": "跟 agent 说「讲讲这道」，它生成后会出现在这里。",
+  "failed": "读取失败",
+  "refresh": "刷新",
+  "histTitle": "最近",
+  "newBadge": "新",
+  "pin": "钉住",
+  "pinned": "已钉",
+  "pinTip": "钉住后新生成的卡不会抢走当前画面",
+  "unpinTip": "取消钉住",
+  "count": "共 {n} 张",
+  "play": "播放",
+  "hint": "按播放开始，讲到哪画到哪。"
+}

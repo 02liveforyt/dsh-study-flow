@@ -1,0 +1,18 @@
+{
+  "tab": "Explain",
+  "open": "Explain",
+  "loading": "Loading…",
+  "empty": "No explain card yet",
+  "emptyHint": "Ask the agent to explain a question; the card appears here once built.",
+  "failed": "Load failed",
+  "refresh": "Refresh",
+  "histTitle": "Recent",
+  "newBadge": "New",
+  "pin": "Pin",
+  "pinned": "Pinned",
+  "pinTip": "While pinned, a newly built card will not take over the stage",
+  "unpinTip": "Unpin",
+  "count": "{n} cards",
+  "play": "Play",
+  "hint": "Press play — it draws as it speaks."
+}
