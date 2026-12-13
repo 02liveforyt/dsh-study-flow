@@ -78,7 +78,7 @@ npm test
 - 只覆盖数学、语文、英语、物理、化学、生物。选到历史、政治、地理，向导照常初始化，但会提示这几科没有依赖图和题库内容，别让 agent 编题。
 - `persona.md` 里的「教学约定」目前是占位，等教学法那一半整理完会换掉。
 - `study` preset 只在桌面版按插件行声明生效（`cordis.patch.desktop.yml`）；npm CLI 那份要把 `packages/study-mode/presets/study/` 整个复制到 `$DSH_HOME/.agent-presets/`。
-- 许可证未定，发布前必须选一个。
+- 代码按 MIT 发布。默认题库里的试卷来自公开渠道抓取，不在 MIT 授权范围内，转载或再分发请自行确认来源。
 - 插件 API 按 DSH `0.1.0-rc.6` 写的（`ctx.systemPrompt.section` 的 text 可以是同步函数、`ctx.tools.register`）。DSH 还在 RC，升级后先跑一遍 `npm test` 和一次真实初始化。
 
 ## 目录
