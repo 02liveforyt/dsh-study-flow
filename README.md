@@ -60,10 +60,11 @@
 
 题库面板右上角有「下载默认题库」：从发布页拉一份 tar.gz 解到 `<错题本目录>/题库/`。包里必须有 `题库.json`，解完才算装上；题库里已经有 `题库.json` 时会先问你要不要覆盖。
 
-地址不写死在代码里，两种给法：
+默认指向本仓库的 release 附件（v0.1.0，约 240 MB）：
 
-- 环境变量 `DSH_DEFAULT_BANK_URL`，指向 release 附件的直链
-- 或者把地址填进 `packages/question-bank/index.js` 的 `DEFAULT_BANK_URL` 再发包
+`https://github.com/02liveforyt/dsh-study-flow/releases/download/v0.1.0/dsh-study-flow-default-bank.tar.gz`
+
+想换成自己的题库包：用环境变量 `DSH_DEFAULT_BANK_URL` 覆盖（指向 release 附件的直链），或者改 `packages/question-bank/index.js` 里的 `DEFAULT_BANK_URL` 再发包。
 
 只收 http/https，只往题库目录里写：绝对路径、盘符、`..`、软硬链接一律不落地。
 

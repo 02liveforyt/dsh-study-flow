@@ -130,7 +130,8 @@ function sandbox(t) {
   const prevUrl = process.env.DSH_DEFAULT_BANK_URL;
   const prevDir = process.env.QUESTION_BANK_DIR;
   process.env.QUESTION_BANK_DIR = bank;
-  delete process.env.DSH_DEFAULT_BANK_URL;
+  // 置空而不是 delete：常量现在带着发布页地址，delete 会让测试真去连 GitHub。
+  process.env.DSH_DEFAULT_BANK_URL = ' ';
   t.after(() => {
     if (prevUrl === undefined) delete process.env.DSH_DEFAULT_BANK_URL;
     else process.env.DSH_DEFAULT_BANK_URL = prevUrl;

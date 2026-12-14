@@ -430,8 +430,9 @@ function formatFull(q, idx) {
 
 // ── 下载默认题库 ──────────────────────────────────────────────
 // 装完是空题库：给一个「下载默认题库」按钮，从发布页拉一份 tar.gz 解到题库根目录。
-// 地址不写死：DSH_DEFAULT_BANK_URL 优先，没设才用 DEFAULT_BANK_URL（发包前填自己的发布页地址）。
-const DEFAULT_BANK_URL = '';
+// DSH_DEFAULT_BANK_URL 优先，没设才用这个；发自己的包时把它改成你的 release 附件直链。
+const DEFAULT_BANK_URL =
+  'https://github.com/02liveforyt/dsh-study-flow/releases/download/v0.1.0/dsh-study-flow-default-bank.tar.gz';
 const MAX_FILES = 200000;
 const MAX_TOTAL_BYTES = 4 * 1024 * 1024 * 1024;
 const MAX_FILE_BYTES = 1024 * 1024 * 1024;
